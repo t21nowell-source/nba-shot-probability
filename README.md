@@ -5,7 +5,7 @@ where it was taken, the type of shot and the game clock.
 
 It studied the 2023-24 regular season and was tested on 2024-25.
 
-| Approach | Log loss (lower is better) |
+| Approach | Log loss |
 |---|---|
 | Guess the average every time | 0.691 |
 | My model | 0.637 |
